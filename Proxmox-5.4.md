@@ -27,5 +27,7 @@ Options for partitions:
   * `chage -d 0 root`
 * Removal of SSH keys generated during installation
   * Deleted /root/.ssh/id_rsa; /root/.ssh/id_rsa.pub; /root/.ssh/authorized_keys
-* Change contents in welcome screen
-  * /usr/bin/pvebanner
+* Change banner
+  * Edit /usr/bin/pvebanner
+* Add banner contents to SSH
+  * Added `Banner /etc/issue` to /etc/ssh/sshd_config
