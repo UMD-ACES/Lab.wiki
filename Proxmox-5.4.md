@@ -23,5 +23,5 @@ Options for partitions:
   * Changed /etc/hosts
   * Changed /etc/hostname
   * `hostname proxmox`
-* Force new password after successful login
+* Force new password after first successful login
   * `chage -d 0 root`
