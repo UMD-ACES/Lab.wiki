@@ -1,4 +1,4 @@
 Welcome to the Lab wiki!
 
-Operating Systems
-* Proxmox 5.4-1
+Disk Images
+* [Proxmox 5.4](https://github.com/UMD-ACES/Lab/wiki/Proxmox-5.4)
