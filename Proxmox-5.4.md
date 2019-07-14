@@ -26,3 +26,6 @@ Options for partitions:
 * Force new password after first successful login
   * `chage -d 0 root`
 * Removal of SSH keys generated during installation
+  * Deleted /root/.ssh/id_rsa; /root/.ssh/id_rsa.pub; /root/.ssh/authorized_keys
+* Change contents in welcome screen
+  * /usr/bin/pvebanner
