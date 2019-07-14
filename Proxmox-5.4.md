@@ -25,3 +25,4 @@ Options for partitions:
   * `hostname proxmox`
 * Force new password after first successful login
   * `chage -d 0 root`
+* Removal of SSH keys generated during installation
