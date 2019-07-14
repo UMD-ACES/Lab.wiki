@@ -7,6 +7,15 @@
 * RAM: 4096 MB
 * CPU: 2 cores + 2 threads
 
+## Container Management
+* [Proxmox Documentation on containers](https://pve.proxmox.com/pve-docs/pct-plain.html)
+  * Section _Container Images_ describes how to download a container template and create a container
+    * Recommendation: Use a Long Term Support version
+    * Storage parameter must be set when creating the container `--storage local-lvm`
+  * Section _Managing containers with pct_ describes how to interact with the container including configuring the container while its running.
+* [Man pages for pct](https://pve.proxmox.com/pve-docs/pct.1.html)
+  * Use this documentation to view all the possible actions and arguments with pct
+
 ## OS Installation
 
 Options for partitions:
@@ -31,3 +40,13 @@ Options for partitions:
   * Edit /usr/bin/pvebanner
 * Add banner contents to SSH
   * Added `Banner /etc/issue` to /etc/ssh/sshd_config
+* Install network tools
+  * `apt-get install net-tools`
+* Install vim editor
+  * `apt-get install vim`
+* Configure network interfaces
+  * Up to 5 network interfaces will be automatically configured to run DHCP
+  * Bridge is set to be a static IP address `172.20.0.1` with no bridge ports (no connection to any of the outside network interfaces). For custom bridge configuration, visit [this link](https://pve.proxmox.com/wiki/Network_Configuration)
+* Add a Debian container template by default into the image
+  * `pveam download local debian-9.0-standard_9.7-1_amd64.tar.gz`
+  
