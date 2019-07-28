@@ -9,10 +9,10 @@
 
 ## Container Management
 * [Proxmox Documentation on containers](https://pve.proxmox.com/pve-docs/pct-plain.html)
-  * Section _Container Images_ describes how to download a container template and create a container
+  * Section **Container Images** describes how to download a container template and create a container
     * Recommendation: Use a Long Term Support version
     * Storage parameter must be set when creating the container `--storage local-lvm`
-  * Section _Managing containers with pct_ describes how to interact with the container including configuring the container while its running.
+  * Section **Managing containers with pct** describes how to interact with the container including configuring the container while its running.
 * [Man pages for pct](https://pve.proxmox.com/pve-docs/pct.1.html)
   * Use this documentation to view all the possible actions and arguments with pct
 
