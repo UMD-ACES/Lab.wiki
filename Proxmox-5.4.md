@@ -63,3 +63,5 @@ Options for partitions:
 ### September 8, 2019
 * Updates / Upgrades
   * `apt-get update && apt-get upgrade && apt-get dist-upgrade`
+* Additional packages: _tmux_, _screen_ and _git_
+* Additional templates: _Ubuntu 16.04_ and Ubuntu 18.04
