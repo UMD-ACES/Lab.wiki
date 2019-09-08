@@ -42,11 +42,11 @@ Options for partitions:
   * Added `Banner /etc/issue` to /etc/ssh/sshd_config
 * Install network tools
   * `apt-get install net-tools`
-* Install vim editor
+* Install _vim_ editor
   * `apt-get install vim`
 * Install _git_
   * `apt-get install git`
-* Install tmux and screen
+* Install _tmux_ and _screen_
   * `apt-get install tmux screen`
 * Configure network interfaces
   * Up to 5 network interfaces will be automatically configured to run DHCP
