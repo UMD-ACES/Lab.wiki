@@ -2,6 +2,8 @@
 
 ## Disk Image
 * Size: 50GB
+* Created July 14, 2019
+* Updated September 8, 2019
 
 ## VM Template Recommendation:
 * RAM: 4096 MB
@@ -55,3 +57,9 @@ Options for partitions:
   * Debian 9.0: `pveam download local debian-9.0-standard_9.7-1_amd64.tar.gz`
   * Ubuntu 16.04: `pveam download local ubuntu-16.04-standard_16.04.5-1_amd64.tar.gz`
   * Ubuntu 18.04: `pveam download local ubuntu-18.04-standard_18.04.1-1_amd64.tar.gz`
+
+## Updates
+
+* September 8, 2019
+  * Updates / Upgrades
+    * `apt-get update && apt-get upgrade && apt-get dist-upgrade`
