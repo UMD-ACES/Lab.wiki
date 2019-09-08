@@ -64,4 +64,4 @@ Options for partitions:
 * Updates / Upgrades
   * `apt-get update && apt-get upgrade && apt-get dist-upgrade`
 * Additional packages: _tmux_, _screen_ and _git_
-* Additional templates: _Ubuntu 16.04_ and Ubuntu 18.04
+* Additional templates: _Ubuntu 16.04_ and _Ubuntu 18.04_
