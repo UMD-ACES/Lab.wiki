@@ -47,6 +47,7 @@ Options for partitions:
 * Configure network interfaces
   * Up to 5 network interfaces will be automatically configured to run DHCP
   * Bridge is set to be a static IP address `172.20.0.1` with no bridge ports (no connection to any of the outside network interfaces). For custom bridge configuration, visit [this link](https://pve.proxmox.com/wiki/Network_Configuration)
-* Add a Debian container template by default into the image
-  * `pveam download local debian-9.0-standard_9.7-1_amd64.tar.gz`
-  
+* Add the following container templates by default into the disk image
+  * Debian 9.0: `pveam download local debian-9.0-standard_9.7-1_amd64.tar.gz`
+  * Ubuntu 16.04: `pveam download local ubuntu-16.04-standard_16.04.5-1_amd64.tar.gz`
+  * Ubuntu 18.04: `pveam download local ubuntu-18.04-standard_18.04.1-1_amd64.tar.gz`
