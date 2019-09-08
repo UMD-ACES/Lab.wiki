@@ -44,6 +44,10 @@ Options for partitions:
   * `apt-get install net-tools`
 * Install vim editor
   * `apt-get install vim`
+* Install _git_
+  * `apt-get install git`
+* Install tmux
+  * `apt-get install tmux`
 * Configure network interfaces
   * Up to 5 network interfaces will be automatically configured to run DHCP
   * Bridge is set to be a static IP address `172.20.0.1` with no bridge ports (no connection to any of the outside network interfaces). For custom bridge configuration, visit [this link](https://pve.proxmox.com/wiki/Network_Configuration)
