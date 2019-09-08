@@ -60,6 +60,6 @@ Options for partitions:
 
 ## Updates
 
-* September 8, 2019
-  * Updates / Upgrades
-    * `apt-get update && apt-get upgrade && apt-get dist-upgrade`
+### September 8, 2019
+* Updates / Upgrades
+  * `apt-get update && apt-get upgrade && apt-get dist-upgrade`
