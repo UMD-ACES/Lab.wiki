@@ -58,6 +58,10 @@ Options for partitions:
   * Ubuntu 16.04: `pveam download local ubuntu-16.04-standard_16.04.5-1_amd64.tar.gz`
   * Ubuntu 18.04: `pveam download local ubuntu-18.04-standard_18.04.1-1_amd64.tar.gz`
 
+## Notes
+
+* Unfortunately, when there are no SSH keys, Proxmox decides to automatically create one during boot. The disk image, however, does not have any SSH keys by default. You can verify this by creating multiple Proxmox machines and seeing different SSH keys for each machine.
+
 ## Updates
 
 ### September 8, 2019
